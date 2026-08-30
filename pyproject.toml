@@ -7,10 +7,18 @@ authors = [
     { name = "Tezy Apps", email = "tezyapps@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "matplotlib>=3.11.1",
+    "pandas>=3.0.5",
+    "scikit-learn>=1.9.0",
+]
 
 [project.scripts]
-unsupervised-ml = "unsupervised_ml:main"
+uml = "unsupervised_ml:main"
+kmc = "kmeans_clustering:main"
+
+[tool.uv.build-backend]
+module-name = ["unsupervised_ml", "kmeans_clustering"]
 
 [build-system]
 requires = ["uv_build>=0.12.4,<0.13.0"]
