@@ -23,3 +23,8 @@ module-name = ["unsupervised_ml", "kmeans_clustering"]
 [build-system]
 requires = ["uv_build>=0.12.4,<0.13.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "spyder-kernels>=3.1.6",
+]
